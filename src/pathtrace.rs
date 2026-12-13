@@ -1338,11 +1338,11 @@ fn sampler_flags(s: &oxideav_mesh3d::Sampler) -> u32 {
 fn material_words(m: &oxideav_render::prepare::PreparedMaterial) -> Vec<u32> {
     let mut w = vec![0u32; MAT_STRIDE];
     let mut put = |i: usize, v: f32| w[i] = v.to_bits();
-    for k in 0..4 {
-        put(k, m.base_color[k]);
+    for (k, &value) in m.base_color.iter().enumerate() {
+        put(k, value);
     }
-    for k in 0..3 {
-        put(4 + k, m.emissive[k]);
+    for (k, &value) in m.emissive.iter().enumerate() {
+        put(4 + k, value);
     }
     let (mode, cutoff) = match m.alpha_mode {
         AlphaMode::Mask { cutoff } => (1u32, cutoff),
