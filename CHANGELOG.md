@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/OxideAV/oxideav-render-vulkan/compare/v0.0.3...v0.0.4) - 2026-12-13
+
+### Other
+
+- Use iterator-based loops for strict Clippy on Rust 1.100
+
 ## [0.0.3](https://github.com/OxideAV/oxideav-render-vulkan/compare/v0.0.2...v0.0.3) - 2026-11-07
 
 ### Other
